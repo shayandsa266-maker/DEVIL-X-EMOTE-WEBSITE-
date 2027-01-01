@@ -1,0 +1,1 @@
+{"build":{"builder":"RAILPACK"},"deploy":{"startCommand":"python main.py","healthcheckPath":"/","restartPolicyType":"ALWAYS","numReplicas":1}}

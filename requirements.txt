@@ -1,0 +1,12 @@
+requests
+httpx
+protobuf>=6.32.0,<7
+pycryptodome
+psutil
+PyJWT
+urllib3
+protobuf-decoder
+pytz
+aiohttp
+python-cfonts==1.5.2
+google-play-scraper
