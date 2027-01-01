@@ -1,0 +1,164 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no"><title>DEVIL X ADMIN</title><link rel="icon" href="/static/logo.png">
+<style>
+@property --a{syntax:"<angle>";initial-value:0deg;inherits:false}
+:root{color-scheme:dark;background:#060914;--b:#2563eb;--b2:#3b82f6;--c:#22d3ee;--rgb:conic-gradient(from var(--a),#2563eb,#60a5fa,#22d3ee,#6366f1,#2563eb)}
+*{box-sizing:border-box;touch-action:pan-x pan-y}
+body{margin:0 auto;max-width:540px;min-height:100vh;padding:0 0 110px;color:#f3f6ff;font:600 16px/1.5 Orbitron,system-ui,"Hind Siliguri",sans-serif;isolation:isolate}
+body::before{content:"";position:fixed;inset:0;z-index:-1;background:radial-gradient(circle at 0 0,#1d4ed855,transparent 55%),radial-gradient(circle at 100% 100%,#1e3a8a55,transparent 55%),radial-gradient(circle at 60% 40%,#22d3ee18,transparent 45%),#060914}
+[hidden]{display:none!important}
+header{position:sticky;top:0;z-index:5;display:flex;justify-content:space-between;align-items:center;gap:8px;padding:12px 14px;background:#080c1af2;border-bottom:1px solid var(--b2);box-shadow:0 4px 24px #2563eb66}
+.brand{display:flex;align-items:center;gap:10px;min-width:0}
+.av{flex:none;display:grid;place-items:center;width:46px;height:46px;border-radius:50%;border:2px solid var(--b2);box-shadow:0 0 14px var(--b);background:linear-gradient(135deg,#1e3a8a,#2563eb);font-weight:900;font-size:14px;animation:sway 4s ease-in-out infinite}
+h1{margin:0;font-size:16px;line-height:1.2;white-space:nowrap;background:linear-gradient(90deg,#fff,#60a5fa,#fff) 0 0/200%;-webkit-background-clip:text;background-clip:text;color:transparent}
+.brand small{display:block;font-size:11px;color:#93c5fd}#st{color:#64748b}#st.on{color:#2dff7a}
+main{padding:14px 14px 0}
+input{width:100%;min-width:0;height:50px;margin-bottom:10px;padding:0 14px;border-radius:14px;border:1px solid #1e3a6e;background:#0b1020cc;color:inherit;font:inherit}
+input:focus{outline:2px solid var(--b2);box-shadow:0 0 18px #3b82f699}
+button{position:relative;overflow:hidden;font:inherit;font-weight:700;color:#fff;border:0;border-radius:14px;padding:12px;cursor:pointer;background:linear-gradient(100deg,#1d4ed8,#3b82f6 50%,#1d4ed8);transition:transform .15s,box-shadow .2s}
+button:focus-visible{outline:2px solid #bfdbfe}
+button::after{content:"";position:absolute;top:0;bottom:0;left:0;width:35%;background:linear-gradient(90deg,transparent,#fff4,transparent);transform:translateX(-150%) skewX(-25deg);animation:swp 3s ease-in-out infinite;pointer-events:none}
+#acc{flex:none;max-width:45%;padding:8px 16px;font-size:13px;border-radius:40px;border:2px solid transparent;background:linear-gradient(110deg,#1e3a8a,#2563eb) padding-box,var(--rgb) border-box;animation:spin 3s linear infinite}
+.hero{position:relative;width:80%;margin:4px auto 20px;padding:4px;border-radius:24px;background:var(--rgb);box-shadow:0 0 26px #2563eb77;animation:spin 3s linear infinite}
+.hero div{position:relative;overflow:hidden;border-radius:20px;padding:22px 10px;text-align:center;background:radial-gradient(circle at 50% 0,#1d4ed8,#0a1028 70%)}
+.hero b{display:block;font-size:24px;letter-spacing:2px;text-shadow:0 0 14px #60a5fa}.hero span{font-size:12px;color:#93c5fd;letter-spacing:3px}
+.hero div::after{content:"";position:absolute;top:0;bottom:0;left:0;width:30%;background:linear-gradient(90deg,transparent,#fff4,transparent);transform:translateX(-150%) skewX(-25deg);animation:swp 3.5s ease-in-out infinite}
+.card{margin-bottom:14px;padding:14px 12px;border-radius:22px;background:#0c1122cc;border:1px solid #3b82f633}
+.squad,.glow,#login .card{border:2px solid transparent;background:linear-gradient(#0c1122,#0c1122) padding-box,conic-gradient(from var(--a),#2563eb,#0f1d44,#22d3ee,#0f1d44,#2563eb) border-box;box-shadow:0 0 22px #2563eb33;animation:spin 4s linear infinite}
+h2{margin:0 0 8px;font-size:14px;letter-spacing:1px;text-shadow:0 0 10px var(--b2)}
+.two{display:grid;grid-template-columns:1fr 1fr;column-gap:10px}
+#team,.uid,#fuid{height:52px;padding:0 12px 0 44px;border:2px solid transparent;background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%2360a5fa' stroke-width='2' stroke-linecap='round'%3E%3Cpath d='M9 4 7 20M17 4l-2 16M4 9h16M3 15h16'/%3E%3C/svg%3E") 14px 50%/20px no-repeat padding-box,linear-gradient(#080b16,#080b16) padding-box,linear-gradient(120deg,#2563eb,#1e2b52 40%,#1e2b52 60%,#22d3ee) border-box}
+.uid,#fuid{background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%2360a5fa' stroke-width='2' stroke-linecap='round'%3E%3Ccircle cx='12' cy='8' r='4'/%3E%3Cpath d='M4 21c1-5 15-5 16 0'/%3E%3C/svg%3E") 14px 50%/20px no-repeat padding-box,linear-gradient(#080b16,#080b16) padding-box,linear-gradient(120deg,#2563eb,#1e2b52 40%,#1e2b52 60%,#22d3ee) border-box}
+#team{letter-spacing:2px}
+.grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px;margin-bottom:12px}
+.em{--l:#2563eb;position:relative;display:flex;flex-direction:column;align-items:center;gap:4px;padding:8px 6px 6px;border-radius:16px;text-align:center;font-size:12px;overflow-wrap:anywhere;background:linear-gradient(160deg,#141c38,#0a0e1c);animation:rise .5s backwards}
+.em:nth-child(3n+2){--l:#22d3ee}.em:nth-child(3n){--l:#818cf8}
+.em::before{content:"";position:absolute;inset:0;border-radius:inherit;border:2px solid var(--l);box-shadow:inset 0 0 14px var(--l);opacity:.35;pointer-events:none;animation:lamp 2s ease-in-out infinite}
+.em img,.em .ph{width:76%;aspect-ratio:1;object-fit:contain;animation:bob 3s ease-in-out infinite}.em .ph{display:grid;place-items:center;font-size:32px}
+.em b{flex:1;font-weight:500}.em small{font-size:10px;color:#94a3c8}
+.em button{width:100%;padding:6px;font-size:12px;border-radius:8px}
+.wide{width:100%;margin-top:10px}#more{background:#0d1530;border:1px solid var(--b2);margin:0 0 14px}
+.link{background:none;border:1px solid var(--b2)}
+nav{position:fixed;left:0;right:0;bottom:0;z-index:6;max-width:540px;margin:auto;display:grid;grid-template-columns:1fr 1fr 1fr;gap:6px;padding:8px 8px calc(8px + env(safe-area-inset-bottom,0px));background:#090d1cf5;border-top:1px solid var(--b2);border-radius:22px 22px 0 0}
+nav button{background:none;color:#94a3c8;font-size:13px;padding:6px 4px;border:2px solid transparent}
+nav button span{display:block;font-size:24px;animation:bob 2.4s ease-in-out infinite}
+nav button.sel{color:#fff;background:linear-gradient(110deg,#1e3a8a,#2563eb) padding-box,var(--rgb) border-box;animation:spin 3s linear infinite}
+#msg{position:fixed;left:14px;right:14px;max-width:512px;margin:auto;bottom:calc(100px + env(safe-area-inset-bottom,0px));z-index:30;padding:12px;border-radius:14px;background:var(--b);text-align:center;box-shadow:0 0 22px var(--b)}
+#login{position:fixed;inset:0;z-index:20;display:grid;place-items:center;padding:20px;overflow:auto;background:radial-gradient(circle at 20% 15%,#1e3a8a,transparent 55%),#060914f5;text-align:center}
+#login .card{width:100%;max-width:340px;padding:22px 18px;border-radius:28px;box-shadow:0 0 40px #2563eb66}
+#lerr{color:#ff7b8a;margin:0;min-height:24px;font-size:13px}
+@keyframes spin{to{--a:360deg}}@keyframes lamp{50%{opacity:1}}@keyframes bob{50%{transform:translateY(-4px)}}@keyframes sway{50%{transform:rotate(8deg) scale(1.08)}}
+@keyframes swp{55%,100%{transform:translateX(420%) skewX(-25deg)}}@keyframes rise{from{opacity:0;transform:translateY(24px) scale(.92)}}
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+.grid .em{color:#fff;font-weight:500}.em img{display:block;margin:auto}header{font-size:18px;font-weight:900}
+/* extra animations */
+.orbs{position:fixed;inset:0;z-index:-1;overflow:hidden;pointer-events:none}
+.orbs i{position:absolute;width:70vmax;height:70vmax;border-radius:50%;background:radial-gradient(closest-side,#2563eb55,transparent);animation:drift 14s ease-in-out infinite alternate}
+.orbs i:nth-child(1){top:-30vmax;left:-30vmax}.orbs i:nth-child(2){bottom:-30vmax;right:-35vmax;animation-delay:-6s}
+.orbs s{position:absolute;bottom:-10px;left:var(--x);width:var(--s);height:var(--s);border-radius:50%;background:#7dd3fc;box-shadow:0 0 8px #38bdf8;opacity:0;animation:up var(--t) linear var(--d) infinite}
+header::after{content:"";position:absolute;left:0;bottom:-1px;width:35%;height:2px;background:linear-gradient(90deg,transparent,#22d3ee,transparent);animation:scan 2.5s linear infinite}
+h1{animation:flow 3s linear infinite}
+header .av{animation:sway 4s ease-in-out infinite,halo 2s ease-in-out infinite}
+.hero{animation:spin 3s linear infinite,float 4s ease-in-out infinite}
+.hero img{animation:breathe 8s ease-in-out infinite alternate}
+.squad h2,.card>h2{animation:glow 2.5s ease-in-out infinite}
+#make,#go{animation:beat 2s ease-in-out infinite}
+#emote,#five,#review{animation:enter .35s ease-out}
+.m{animation:enter .3s ease-out}
+#msg{animation:enter .3s cubic-bezier(.2,1.6,.4,1)}
+.rp{position:absolute;width:20px;height:20px;margin:-10px;border-radius:50%;background:#fff9;pointer-events:none;animation:rip .5s ease-out forwards}
+@keyframes drift{to{transform:translate(18vmax,12vmax) scale(1.2)}}
+@keyframes up{10%{opacity:.9}90%{opacity:.5}to{transform:translate(30px,-105vh);opacity:0}}
+@keyframes scan{from{transform:translateX(-100%)}to{transform:translateX(300%)}}
+@keyframes flow{to{background-position:-200% 0}}
+@keyframes halo{50%{box-shadow:0 0 24px 4px #22d3ee}}
+@keyframes float{50%{translate:0 -7px}}
+@keyframes breathe{to{transform:scale(1.08)}}
+@keyframes glow{50%{text-shadow:0 0 18px #22d3ee}}
+@keyframes beat{50%{transform:scale(1.025)}}
+@keyframes enter{from{opacity:0;transform:translateY(18px)}}
+@keyframes rip{to{transform:scale(12);opacity:0}}
+/* extra animations 2 */
+#splash{position:fixed;inset:0;z-index:50;display:grid;place-content:center;justify-items:center;gap:16px;background:#060914;pointer-events:none;animation:bye .4s 1.3s forwards}
+#splash img{width:150px;height:150px;border-radius:50%;animation:zoomin .8s cubic-bezier(.2,1.5,.4,1),halo 1s ease-in-out infinite}
+#splash i{width:160px;height:4px;border-radius:4px;background:linear-gradient(90deg,#2563eb,#22d3ee);transform-origin:left;animation:fill 1.3s ease-out both}
+.orbs u{position:absolute;top:var(--y);left:100%;width:110px;height:2px;background:linear-gradient(90deg,#7dd3fc,transparent);animation:meteor 6s linear var(--d) infinite;opacity:0}
+.em::after{content:"";position:absolute;inset:0;border-radius:inherit;background:linear-gradient(115deg,transparent 40%,#fff3 50%,transparent 60%);background-size:300% 100%;pointer-events:none;animation:glint 3.5s linear infinite}
+.em:nth-child(3n+2)::after{animation-delay:.3s}.em:nth-child(3n)::after{animation-delay:.6s}
+.burst{position:fixed;z-index:35;pointer-events:none;font-style:normal;color:#7dd3fc;text-shadow:0 0 8px #2563eb;animation:burst .8s ease-out forwards}
+.reveal{animation:reveal .6s cubic-bezier(.2,1.3,.4,1) backwards}
+nav button.sel span{animation:dance .8s ease-in-out infinite}
+.llogo{animation:halo 2s ease-in-out infinite}
+@keyframes bye{to{opacity:0;visibility:hidden;transform:scale(1.15)}}
+@keyframes zoomin{from{opacity:0;transform:scale(.3) rotate(-180deg)}}
+@keyframes fill{from{transform:scaleX(0)}}
+@keyframes meteor{0%{opacity:0;transform:rotate(-35deg) translateX(0)}3%{opacity:1}22%,100%{opacity:0;transform:rotate(-35deg) translateX(-130vmax)}}
+@keyframes glint{from{background-position:100% 0}to{background-position:-50% 0}}
+@keyframes burst{to{transform:translate(var(--x),var(--y)) rotate(220deg) scale(.3);opacity:0}}
+@keyframes reveal{from{opacity:0;transform:translateY(40px) scale(.9)}}
+@keyframes dance{25%{transform:rotate(-14deg) scale(1.15)}75%{transform:rotate(14deg) scale(1.15)}}
+.card{animation:reveal .6s backwards}
+@media(prefers-reduced-motion:reduce){#splash,.orbs u,.burst{display:none}}
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important}.orbs s,.rp{display:none}}
+.hero{animation:float 4s ease-in-out infinite;background:linear-gradient(#2563eb,#22d3ee)}
+.hero canvas{animation:none}
+.em{transition:transform .2s;animation:deal .6s cubic-bezier(.2,1.3,.4,1) backwards}
+.em:nth-child(3n+2){animation-delay:.09s}.em:nth-child(3n){animation-delay:.18s}
+@keyframes deal{from{opacity:0;transform:perspective(600px) rotateY(90deg) translateY(30px)}}
+*{-webkit-tap-highlight-color:transparent}
+/* category buttons */
+.cats{display:grid;grid-template-columns:repeat(12,1fr);gap:10px 7px;margin:2px 0 16px}
+.cats button{grid-column:span 3;height:46px;min-width:0;padding:0 2px;border-radius:40px;border:2px solid #8fdcff;background:linear-gradient(125deg,#0a6cff 0,#0038c8 17%,#01030d 34% 68%,#0038c8 84%,#0a6cff);box-shadow:0 0 0 2px #0050ff,0 0 14px 2px #0a6cff,inset 0 0 0 2px #010718,inset 0 0 0 3px #1479ff,inset 0 0 12px #0a6cff;font:800 clamp(12px,3.7vw,17px)/1 "Roboto Condensed","Arial Narrow",system-ui,sans-serif;letter-spacing:.5px;animation:neon 2s ease-in-out infinite}
+.cats button{grid-column:span 4}.cats button:first-child{grid-column:1/-1}
+.cats button span{background:linear-gradient(#fff 25%,#7fd8ff 55%,#159bff);-webkit-background-clip:text;background-clip:text;color:transparent;filter:drop-shadow(0 2px 0 #0047d6)}
+.cats button:nth-child(even){animation-delay:-1s}.cats button:nth-child(even)::after{animation-delay:-1.5s}
+.cats button:active{transform:scale(.93)}
+.cats button.on{border-color:#fff;background:linear-gradient(125deg,#5fe0ff,#0a6cff 30%,#0038c8 70%,#22d3ee);box-shadow:0 0 0 2px #22d3ee,0 0 24px 6px #0a8cff,inset 0 0 14px #9be8ff;transform:scale(1.05)}
+.cats button.on span{background:none;color:#fff}
+#none{text-align:center;color:#93c5fd}
+@keyframes neon{50%{filter:brightness(1.35)}}
+</style></head><body>
+<div class="orbs" aria-hidden="true"><i></i><i></i></div>
+<header><div class="brand"><img class="av" src="/static/logo.png" alt="">DEVIL X ADMIN</div></header>
+<main>
+<div class="card" id="gate"><h2>Admin Login</h2><input id="apw" type="password" placeholder="Admin password"><button class="wide" id="alog">Login</button></div>
+<div id="panel" hidden>
+
+<div class="card"><h2>Join Button Links</h2><label for="lmoney">FREE MONEY INCOME JOIN GROUP</label><input id="lmoney" type="url" placeholder="https://t.me/..." maxlength="500"><label for="lweb">JOIN EMOTE BOT WEBSITE (Next update)</label><input id="lweb" type="url" placeholder="https://..." maxlength="500"><label for="lredeem">GET REDEEM</label><input id="lredeem" type="url" placeholder="https://..." maxlength="500"><button class="wide" id="lsave">Save Links</button></div>
+<h2>Select category</h2><div class="cats" id="cats" role="group" aria-label="Emote category"><button type="button" data-c="all" aria-pressed="false" class="on"><span>ALL</span></button><button type="button" data-c="evos" aria-pressed="false"><span>EVOS</span></button><button type="button" data-c="rare" aria-pressed="false"><span>RARE</span></button><button type="button" data-c="epic" aria-pressed="false"><span>EPIC</span></button><button type="button" data-c="mythic" aria-pressed="false"><span>MYTHIC</span></button><button type="button" data-c="artifact" aria-pressed="false"><span>ARTIFACT</span></button><button type="button" data-c="upcoming" aria-pressed="false"><span>UPCOMING</span></button></div>
+<div class="card"><h2>Rename Emotes</h2><textarea id="ntext" rows="5" placeholder="909051006 Real name" style="width:100%;padding:12px;border-radius:14px;border:1px solid #1e3a6e;background:#0b1020;color:inherit;font:inherit"></textarea><button class="wide" id="nsave">Save Names</button></div>
+<div class="card"><h2>Add Emote</h2><input id="name" placeholder="Emote name" maxlength="40"><input id="code" inputmode="numeric" placeholder="Emote code"><input id="img" type="file" accept="image/*" style="padding-top:12px"><button class="wide" id="save">Save Emote</button></div>
+<div class="card"><h2>All Emotes (tap twice to delete)</h2><p id="count"></p><input id="find" placeholder="Search by name or ID"><div class="grid" id="grid"></div><button class="wide" id="more">See More</button></div>
+<div class="card"><h2>Reviews (tap to delete)</h2><div id="revs"></div></div>
+</div>
+</main>
+<div id="msg" role="status" hidden></div>
+<script src="/static/cats.js"></script><script>
+const $=id=>document.getElementById(id),base=location.pathname.replace(/\/$/,'');let t,armed='';
+const say=m=>{$('msg').textContent=m;$('msg').hidden=false;clearTimeout(t);t=setTimeout(()=>$('msg').hidden=true,4000)};
+const shrink=async f=>{const i=await createImageBitmap(f),k=Math.min(1,256/Math.max(i.width,i.height)),c=document.createElement('canvas');c.width=i.width*k;c.height=i.height*k;c.getContext('2d').drawImage(i,0,0,c.width,c.height);return new Promise(r=>c.toBlob(r,'image/png'))};
+const fill=l=>{$('lmoney').value=l.money;$('lweb').value=l.website;$('lredeem').value=l.redeem};
+async function loadLinks(){const r=await fetch(base+'/links');if(r.ok)fill((await r.json()).links)}
+$('lsave').onclick=async()=>{$('lsave').disabled=true;
+try{const r=await fetch(base+'/links',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({money:$('lmoney').value,website:$('lweb').value,redeem:$('lredeem').value})}),d=await r.json();say(d.message||d.error);if(r.ok)fill(d.links)}catch(e){say('Could not save the links')}
+$('lsave').disabled=false};
+let cat='all';
+document.querySelectorAll('#cats button').forEach(b=>b.onclick=()=>{cat=b.dataset.c;document.querySelectorAll('#cats button').forEach(x=>{x.classList.toggle('on',x===b);x.setAttribute('aria-pressed',x===b)});shown=30;draw()});
+async function load(){const res=await fetch(base+'/list');$('gate').hidden=res.ok;$('panel').hidden=!res.ok;if(!res.ok)return;const d=await res.json();const rv=await(await fetch('/api/reviews')).json();
+$('revs').replaceChildren(...rv.reviews.reverse().map(r=>{const b=document.createElement('button');b.className='wide';b.textContent=r.user+': '+(r.text||'(photo)');
+if(r.image){const i=document.createElement('img');i.src=r.image;i.alt='';i.style.cssText='display:block;max-width:100%;margin:auto';b.append(i)}
+b.onclick=async()=>{if(armed!==r.id){armed=r.id;return say('Tap again to delete')}armed='';await fetch(base+'/review-delete',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({id:r.id})});load()};return b}));emotes=d.emotes;draw()}
+let emotes=[],shown=30;
+function draw(){const q=$('find').value.toLowerCase(),list=emotes.filter(e=>(cat==='all'||(e.cat||catOf(e.id))===cat)&&(e.name+' '+e.id).toLowerCase().includes(q));
+$('count').textContent=list.length+' emotes';$('more').hidden=list.length<=shown;
+$('grid').replaceChildren(...list.slice(0,shown).map(e=>{const b=document.createElement('button');b.className='em';b.textContent=e.name;const s=document.createElement('small');s.textContent=e.id+' · '+(e.cat||catOf(e.id)).toUpperCase();b.append(s);
+if(e.image){const i=document.createElement('img');i.loading='lazy';i.src=e.image;i.alt='';b.classList.add('pic');b.prepend(i)}
+b.onclick=async()=>{if(armed!==e.id){armed=e.id;$('name').value=e.name;$('code').value=e.id;return say('Tap again to delete, or pick a category and Save Emote to move')}armed='';const r=await fetch(base+'/delete',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({code:e.id})});const x=await r.json();say(x.message||x.error);$('name').value=$('code').value='';load()};return b}))}
+$('find').oninput=()=>{shown=30;draw()};$('more').onclick=()=>{shown+=30;draw()};
+$('save').onclick=async()=>{if(cat==='all')return say('Select a category first');const f=new FormData();f.append('cat',cat);f.append('name',$('name').value);f.append('code',$('code').value.trim());$('save').disabled=true;
+try{if($('img').files[0])f.append('image',await shrink($('img').files[0]),'emote.png');const r=await fetch(base+'/add',{method:'POST',body:f}),d=await r.json();say(d.message||d.error);if(r.ok){$('name').value=$('code').value=$('img').value='';load()}}catch(e){say('Could not save the emote')}
+$('save').disabled=false};
+$('alog').onclick=async()=>{const r=await fetch(base+'/login',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({password:$('apw').value})}),d=await r.json();say(d.message||d.error);if(r.ok){$('apw').value='';load();loadLinks()}};
+$('nsave').onclick=async()=>{try{const r=await fetch(base+'/names',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({text:$('ntext').value})}),d=await r.json();say(d.message||d.error);if(r.ok){$('ntext').value='';load()}}catch(e){say('Could not save the names')}};
+$('apw').onkeydown=e=>{if(e.key==='Enter')$('alog').click()};
+const orbs=document.querySelector('.orbs');
+</script><script src="/static/fx.js?v=2"></script></body></html>

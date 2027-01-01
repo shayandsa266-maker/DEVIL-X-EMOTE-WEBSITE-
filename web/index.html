@@ -1,0 +1,261 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no"><title>DEVIL X EMOTE</title><link rel="icon" href="/static/logo.png"><link rel="apple-touch-icon" href="/static/logo.png">
+<style>
+@property --a{syntax:"<angle>";initial-value:0deg;inherits:false}
+:root{color-scheme:dark;background:#060914;--b:#2563eb;--b2:#3b82f6;--c:#22d3ee;--rgb:conic-gradient(from var(--a),#2563eb,#60a5fa,#22d3ee,#6366f1,#2563eb)}
+*{box-sizing:border-box;touch-action:pan-x pan-y}
+body{margin:0 auto;max-width:540px;min-height:100vh;padding:0 0 110px;color:#f3f6ff;font:600 16px/1.5 Orbitron,system-ui,"Hind Siliguri",sans-serif;isolation:isolate}
+body::before{content:"";position:fixed;inset:0;z-index:-1;background:radial-gradient(circle at 0 0,#1d4ed855,transparent 55%),radial-gradient(circle at 100% 100%,#1e3a8a55,transparent 55%),radial-gradient(circle at 60% 40%,#22d3ee18,transparent 45%),#060914}
+[hidden]{display:none!important}
+header{position:sticky;top:0;z-index:5;display:flex;justify-content:space-between;align-items:center;gap:8px;padding:12px 14px;background:#080c1af2;border-bottom:1px solid var(--b2);box-shadow:0 4px 24px #2563eb66}
+.brand{display:flex;align-items:center;gap:10px;min-width:0}
+.av{flex:none;display:grid;place-items:center;width:46px;height:46px;border-radius:50%;border:2px solid var(--b2);box-shadow:0 0 14px var(--b);background:linear-gradient(135deg,#1e3a8a,#2563eb);font-weight:900;font-size:14px;animation:sway 4s ease-in-out infinite}
+h1{margin:0;font-size:16px;line-height:1.2;white-space:nowrap;background:linear-gradient(90deg,#fff,#60a5fa,#fff) 0 0/200%;-webkit-background-clip:text;background-clip:text;color:transparent}
+.brand small{display:block;font-size:11px;color:#93c5fd}#st{color:#64748b}#st.on{color:#2dff7a}
+main{padding:14px 14px 0}
+input{width:100%;min-width:0;height:50px;margin-bottom:10px;padding:0 14px;border-radius:14px;border:1px solid #1e3a6e;background:#0b1020cc;color:inherit;font:inherit}
+input:focus{outline:2px solid var(--b2);box-shadow:0 0 18px #3b82f699}
+button{position:relative;overflow:hidden;font:inherit;font-weight:700;color:#fff;border:0;border-radius:14px;padding:12px;cursor:pointer;background:linear-gradient(100deg,#1d4ed8,#3b82f6 50%,#1d4ed8);transition:transform .15s,box-shadow .2s}
+button:focus-visible{outline:2px solid #bfdbfe}
+button::after{content:"";position:absolute;top:0;bottom:0;left:0;width:35%;background:linear-gradient(90deg,transparent,#fff4,transparent);transform:translateX(-150%) skewX(-25deg);animation:swp 3s ease-in-out infinite;pointer-events:none}
+#acc{flex:none;white-space:nowrap;padding:8px 16px;font-size:13px;border-radius:40px;border:2px solid transparent;background:linear-gradient(110deg,#1e3a8a,#2563eb) padding-box,var(--rgb) border-box;animation:spin 3s linear infinite}
+.hero{position:relative;width:80%;margin:4px auto 20px;padding:4px;border-radius:24px;background:var(--rgb);box-shadow:0 0 26px #2563eb77;animation:spin 3s linear infinite}
+.hero div{position:relative;overflow:hidden;border-radius:20px;padding:22px 10px;text-align:center;background:radial-gradient(circle at 50% 0,#1d4ed8,#0a1028 70%)}
+.hero b{display:block;font-size:24px;letter-spacing:2px;text-shadow:0 0 14px #60a5fa}.hero span{font-size:12px;color:#93c5fd;letter-spacing:3px}
+.hero div::after{content:"";position:absolute;top:0;bottom:0;left:0;width:30%;background:linear-gradient(90deg,transparent,#fff4,transparent);transform:translateX(-150%) skewX(-25deg);animation:swp 3.5s ease-in-out infinite}
+.card{margin-bottom:14px;padding:14px 12px;border-radius:22px;background:#0c1122cc;border:1px solid #3b82f633}
+.squad,.glow,#login .card{border:2px solid transparent;background:linear-gradient(#0c1122,#0c1122) padding-box,conic-gradient(from var(--a),#2563eb,#0f1d44,#22d3ee,#0f1d44,#2563eb) border-box;box-shadow:0 0 22px #2563eb33;animation:spin 4s linear infinite}
+h2{margin:0 0 8px;font-size:14px;letter-spacing:1px;text-shadow:0 0 10px var(--b2)}
+.two{display:grid;grid-template-columns:1fr 1fr;column-gap:10px}
+#team,.uid,#fuid{height:52px;padding:0 12px 0 44px;border:2px solid transparent;background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%2360a5fa' stroke-width='2' stroke-linecap='round'%3E%3Cpath d='M9 4 7 20M17 4l-2 16M4 9h16M3 15h16'/%3E%3C/svg%3E") 14px 50%/20px no-repeat padding-box,linear-gradient(#080b16,#080b16) padding-box,linear-gradient(120deg,#2563eb,#1e2b52 40%,#1e2b52 60%,#22d3ee) border-box}
+.uid,#fuid{background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%2360a5fa' stroke-width='2' stroke-linecap='round'%3E%3Ccircle cx='12' cy='8' r='4'/%3E%3Cpath d='M4 21c1-5 15-5 16 0'/%3E%3C/svg%3E") 14px 50%/20px no-repeat padding-box,linear-gradient(#080b16,#080b16) padding-box,linear-gradient(120deg,#2563eb,#1e2b52 40%,#1e2b52 60%,#22d3ee) border-box}
+#team{letter-spacing:2px}
+.grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px;margin-bottom:12px}
+.em{--l:#2563eb;position:relative;display:flex;flex-direction:column;align-items:center;gap:4px;padding:8px 6px 6px;border-radius:16px;text-align:center;font-size:12px;overflow-wrap:anywhere;background:linear-gradient(160deg,#141c38,#0a0e1c);animation:rise .5s backwards}
+.em:nth-child(3n+2){--l:#22d3ee}.em:nth-child(3n){--l:#818cf8}
+.em::before{content:"";position:absolute;inset:0;border-radius:inherit;border:2px solid var(--l);box-shadow:inset 0 0 14px var(--l);opacity:.35;pointer-events:none;animation:lamp 2s ease-in-out infinite}
+.em img,.em .ph{width:76%;aspect-ratio:1;object-fit:contain;animation:bob 3s ease-in-out infinite}.em .ph{display:grid;place-items:center;font-size:32px}
+.em b{flex:1;font-weight:500}.em small{font-size:10px;color:#94a3c8}
+.em button{width:100%;padding:6px;font-size:12px;border-radius:8px}
+.wide{width:100%;margin-top:10px}#more{background:#0d1530;border:1px solid var(--b2);margin:0 0 14px}
+.link{background:none;border:1px solid var(--b2)}
+nav{position:fixed;left:0;right:0;bottom:0;z-index:6;max-width:540px;margin:auto;display:grid;grid-template-columns:1fr 1fr 1fr;gap:6px;padding:8px 8px calc(8px + env(safe-area-inset-bottom,0px));background:#090d1cf5;border-top:1px solid var(--b2);border-radius:22px 22px 0 0}
+nav button{background:none;color:#94a3c8;font-size:13px;padding:6px 4px;border:2px solid transparent}
+nav button span{display:block;font-size:24px;animation:bob 2.4s ease-in-out infinite}
+nav button.sel{color:#fff;background:linear-gradient(110deg,#1e3a8a,#2563eb) padding-box,var(--rgb) border-box;animation:spin 3s linear infinite}
+#msg{position:fixed;left:14px;right:14px;max-width:512px;margin:auto;bottom:calc(100px + env(safe-area-inset-bottom,0px));z-index:30;padding:12px;border-radius:14px;background:var(--b);text-align:center;box-shadow:0 0 22px var(--b)}
+#login{position:fixed;inset:0;z-index:20;display:grid;place-items:center;padding:20px;overflow:auto;background:radial-gradient(circle at 20% 15%,#1e3a8a,transparent 55%),#060914f5;text-align:center}
+#login .card{width:100%;max-width:340px;padding:22px 18px;border-radius:28px;box-shadow:0 0 40px #2563eb66}
+#lerr{color:#ff7b8a;margin:0;min-height:24px;font-size:13px}
+@keyframes spin{to{--a:360deg}}@keyframes lamp{50%{opacity:1}}@keyframes bob{50%{transform:translateY(-4px)}}@keyframes sway{50%{transform:rotate(8deg) scale(1.08)}}
+@keyframes swp{55%,100%{transform:translateX(420%) skewX(-25deg)}}@keyframes rise{from{opacity:0;transform:translateY(24px) scale(.92)}}
+/* extra animations */
+.orbs{position:fixed;inset:0;z-index:-1;overflow:hidden;pointer-events:none}
+.orbs i{position:absolute;width:70vmax;height:70vmax;border-radius:50%;background:radial-gradient(closest-side,#2563eb55,transparent);animation:drift 14s ease-in-out infinite alternate}
+.orbs i:nth-child(1){top:-30vmax;left:-30vmax}.orbs i:nth-child(2){bottom:-30vmax;right:-35vmax;animation-delay:-6s}
+.orbs s{position:absolute;bottom:-10px;left:var(--x);width:var(--s);height:var(--s);border-radius:50%;background:#7dd3fc;box-shadow:0 0 8px #38bdf8;opacity:0;animation:up var(--t) linear var(--d) infinite}
+header::after{content:"";position:absolute;left:0;bottom:-1px;width:35%;height:2px;background:linear-gradient(90deg,transparent,#22d3ee,transparent);animation:scan 2.5s linear infinite}
+h1{animation:flow 3s linear infinite}
+header .av{animation:sway 4s ease-in-out infinite,halo 2s ease-in-out infinite}
+.hero{animation:spin 3s linear infinite,float 4s ease-in-out infinite}
+.hero img{animation:breathe 8s ease-in-out infinite alternate}
+.squad h2,.card>h2{animation:glow 2.5s ease-in-out infinite}
+
+#emote,#five,#review{animation:enter .35s ease-out}
+.m{animation:enter .3s ease-out}
+#msg{animation:enter .3s cubic-bezier(.2,1.6,.4,1)}
+.rp{position:absolute;width:20px;height:20px;margin:-10px;border-radius:50%;background:#fff9;pointer-events:none;animation:rip .5s ease-out forwards}
+@keyframes drift{to{transform:translate(18vmax,12vmax) scale(1.2)}}
+@keyframes up{10%{opacity:.9}90%{opacity:.5}to{transform:translate(30px,-105vh);opacity:0}}
+@keyframes scan{from{transform:translateX(-100%)}to{transform:translateX(300%)}}
+@keyframes flow{to{background-position:-200% 0}}
+@keyframes halo{50%{box-shadow:0 0 24px 4px #22d3ee}}
+@keyframes float{50%{translate:0 -7px}}
+@keyframes breathe{to{transform:scale(1.08)}}
+@keyframes glow{50%{text-shadow:0 0 18px #22d3ee}}
+@keyframes beat{50%{transform:scale(1.025)}}
+@keyframes enter{from{opacity:0;transform:translateY(18px)}}
+@keyframes rip{to{transform:scale(12);opacity:0}}
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+#chat{display:flex;flex-direction:column;gap:8px;height:calc(100vh - 340px);min-height:160px;overflow-y:auto;padding:8px 2px}
+.m{align-self:flex-start;max-width:85%;padding:8px 12px;border-radius:4px 16px 16px 16px;background:#141c38;overflow-wrap:anywhere;white-space:pre-wrap;touch-action:pan-y}
+.m.me{align-self:flex-end;border-radius:16px 4px 16px 16px;background:#1d4ed8}.m b{display:block;font-size:12px;color:#00e5ff}
+.m img{display:block;max-width:100%;border-radius:10px;margin-top:4px}.m small{display:block;text-align:right;font-size:10px;color:#8fa6d1}
+#bar{display:flex;gap:8px;align-items:center;margin-top:8px}#bar input{margin:0;flex:1}#bar label{font-size:24px;cursor:pointer}#bar label.on{filter:drop-shadow(0 0 6px #2dff7a)}#bar button{width:50px;height:50px;padding:0;border-radius:50%}
+.hero div{padding:0;line-height:0;background:#060914}.hero img{display:block;width:100%;height:auto}
+.llogo{width:110px;height:110px;border-radius:50%;box-shadow:0 0 26px #2563eb;animation:bob 2.4s ease-in-out infinite}
+.hero div{isolation:isolate}@media(prefers-reduced-motion:reduce){.orbs s,.rp{display:none}}
+/* extra animations 2 */
+#splash{position:fixed;inset:0;z-index:50;display:grid;place-content:center;justify-items:center;gap:16px;background:#060914;pointer-events:none;animation:bye .4s 1.3s forwards}
+#splash img{width:150px;height:150px;border-radius:50%;animation:zoomin .8s cubic-bezier(.2,1.5,.4,1),halo 1s ease-in-out infinite}
+#splash i{width:160px;height:4px;border-radius:4px;background:linear-gradient(90deg,#2563eb,#22d3ee);transform-origin:left;animation:fill 1.3s ease-out both}
+.orbs u{position:absolute;top:var(--y);left:100%;width:110px;height:2px;background:linear-gradient(90deg,#7dd3fc,transparent);animation:meteor 6s linear var(--d) infinite;opacity:0}
+.em::after{content:"";position:absolute;inset:0;border-radius:inherit;background:linear-gradient(115deg,transparent 40%,#fff3 50%,transparent 60%);background-size:300% 100%;pointer-events:none;animation:glint 3.5s linear infinite}
+.em:nth-child(3n+2)::after{animation-delay:.3s}.em:nth-child(3n)::after{animation-delay:.6s}
+.burst{position:fixed;z-index:35;pointer-events:none;font-style:normal;color:#7dd3fc;text-shadow:0 0 8px #2563eb;animation:burst .8s ease-out forwards}
+.reveal{animation:reveal .6s cubic-bezier(.2,1.3,.4,1) backwards}
+nav button.sel span{animation:dance .8s ease-in-out infinite}
+.llogo{animation:halo 2s ease-in-out infinite}
+@keyframes bye{to{opacity:0;visibility:hidden;transform:scale(1.15)}}
+@keyframes zoomin{from{opacity:0;transform:scale(.3) rotate(-180deg)}}
+@keyframes fill{from{transform:scaleX(0)}}
+@keyframes meteor{0%{opacity:0;transform:rotate(-35deg) translateX(0)}3%{opacity:1}22%,100%{opacity:0;transform:rotate(-35deg) translateX(-130vmax)}}
+@keyframes glint{from{background-position:100% 0}to{background-position:-50% 0}}
+@keyframes burst{to{transform:translate(var(--x),var(--y)) rotate(220deg) scale(.3);opacity:0}}
+@keyframes reveal{from{opacity:0;transform:translateY(40px) scale(.9)}}
+@keyframes dance{25%{transform:rotate(-14deg) scale(1.15)}75%{transform:rotate(14deg) scale(1.15)}}
+@media(prefers-reduced-motion:reduce){#splash,.orbs u,.burst{display:none}}
+.ic{width:1.3em;height:1.3em;vertical-align:-.3em;margin-right:8px;fill:none;stroke:#60a5fa;stroke-width:2;stroke-linecap:round;stroke-linejoin:round;filter:drop-shadow(0 0 4px #2563eb)}
+nav .ic,.ph .ic,#bar .ic{margin:0}nav .ic{width:26px;height:26px}nav button.sel .ic,#rsend .ic{stroke:#fff}.ph .ic{width:44px;height:44px}
+#st{display:inline-block;width:8px;height:8px;border-radius:50%;background:currentColor}
+.burst{width:9px;height:9px;background:#7dd3fc;box-shadow:0 0 8px #2563eb;rotate:45deg}
+#myacc{margin:0 0 14px;height:52px;letter-spacing:2px;border:2px solid transparent;background:linear-gradient(110deg,#1e3a8a,#2563eb) padding-box,var(--rgb) border-box;animation:spin 3s linear infinite}
+#binfo{margin:0 0 12px;font-size:14px;color:#93c5fd}select{width:100%;height:50px;padding:0 14px;margin-bottom:8px;border-radius:14px;border:1px solid #1e3a6e;background:#0b1020;color:inherit;font:inherit}
+.hero{animation:float 4s ease-in-out infinite;background:linear-gradient(#2563eb,#22d3ee)}
+.hero canvas{animation:none}
+.em{transition:transform .2s;animation:deal .6s cubic-bezier(.2,1.3,.4,1) backwards}
+.em:nth-child(3n+2){animation-delay:.09s}.em:nth-child(3n){animation-delay:.18s}
+@keyframes deal{from{opacity:0;transform:perspective(600px) rotateY(90deg) translateY(30px)}}
+/* join buttons */
+.joins{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-bottom:14px;padding:10px}
+.joins a{--l:#3b82f6;display:flex;flex-direction:column;align-items:center;gap:10px;min-width:0;padding:14px 8px 10px;border-radius:18px;border:2px solid var(--l);background:linear-gradient(160deg,#17377a,#0a1230);box-shadow:0 0 16px #2563eb66;color:#fff;text-align:center;text-decoration:none;font-size:12px;line-height:1.35;transition:transform .15s}
+.joins a.money{--l:#fbbf24;background:linear-gradient(160deg,#4a3508,#0f1020);box-shadow:0 0 16px #fbbf2455}
+.joins a:focus-visible{outline:2px solid #bfdbfe}
+.joins i{display:grid;place-items:center;width:64px;height:64px;border-radius:50%;border:2px solid var(--l);background:#060914;box-shadow:0 0 16px var(--l);animation:bob 2.4s ease-in-out infinite}
+.joins svg{width:44px;height:44px}
+.joins b{flex:1}
+.joins small{width:100%;padding:6px 2px;border-radius:10px;background:var(--l);font-size:11px;font-weight:800}
+.joins .money small{color:#1c1300}
+*{-webkit-tap-highlight-color:transparent}
+.acts{display:flex;flex:none;gap:6px;align-items:center}#coin{white-space:nowrap;padding:8px 10px;font-size:13px}
+.brand h1{white-space:nowrap;overflow:hidden;text-overflow:ellipsis}.brand>div{min-width:0}
+@media(max-width:380px){header{padding:10px}.brand{gap:7px}.brand h1{font-size:14px}#acc{padding:8px 12px}}
+#coin{display:flex;align-items:center;justify-content:center;gap:6px;border:2px solid transparent;background:linear-gradient(110deg,#1e3a8a,#2563eb) padding-box,var(--rgb) border-box;animation:spin 3s linear infinite}
+#coin{border-radius:40px;padding:6px 10px}
+.ci{width:24px;height:24px;animation:flip 2.4s linear infinite}.ti{width:32px;height:32px;animation:sway 2s ease-in-out infinite}
+.joins img{width:48px;height:48px}
+@keyframes flip{50%{transform:rotateY(180deg)}to{transform:rotateY(360deg)}}
+/* category buttons */
+.cats{display:grid;grid-template-columns:repeat(12,1fr);gap:10px 7px;margin:2px 0 16px}
+.cats button{grid-column:span 3;height:46px;min-width:0;padding:0 2px;border-radius:40px;border:2px solid #8fdcff;background:linear-gradient(125deg,#0a6cff 0,#0038c8 17%,#01030d 34% 68%,#0038c8 84%,#0a6cff);box-shadow:0 0 0 2px #0050ff,0 0 14px 2px #0a6cff,inset 0 0 0 2px #010718,inset 0 0 0 3px #1479ff,inset 0 0 12px #0a6cff;font:800 clamp(12px,3.7vw,17px)/1 "Roboto Condensed","Arial Narrow",system-ui,sans-serif;letter-spacing:.5px;animation:neon 2s ease-in-out infinite}
+.cats button:nth-child(n+5){grid-column:span 4}
+.cats button span{background:linear-gradient(#fff 25%,#7fd8ff 55%,#159bff);-webkit-background-clip:text;background-clip:text;color:transparent;filter:drop-shadow(0 2px 0 #0047d6)}
+.cats button:nth-child(even){animation-delay:-1s}.cats button:nth-child(even)::after{animation-delay:-1.5s}
+.cats button:active{transform:scale(.93)}
+.cats button.on{border-color:#fff;background:linear-gradient(125deg,#5fe0ff,#0a6cff 30%,#0038c8 70%,#22d3ee);box-shadow:0 0 0 2px #22d3ee,0 0 24px 6px #0a8cff,inset 0 0 14px #9be8ff;transform:scale(1.05)}
+.cats button.on span{background:none;color:#fff}
+#none{text-align:center;color:#93c5fd}
+#gredeem{position:relative;overflow:hidden;display:flex;align-items:center;justify-content:center;gap:6px;height:52px;margin:0 0 14px;border-radius:14px;letter-spacing:1px;font-weight:700;color:#fff;text-decoration:none;border:2px solid transparent;background:linear-gradient(110deg,#1e3a8a,#2563eb) padding-box,var(--rgb) border-box;animation:spin 3s linear infinite,beat 2s ease-in-out infinite;transition:transform .15s}
+#gredeem::after{content:"";position:absolute;top:0;bottom:0;left:0;width:35%;background:linear-gradient(90deg,transparent,#fff4,transparent);transform:translateX(-150%) skewX(-25deg);animation:swp 3s ease-in-out infinite;pointer-events:none}
+#gredeem:active{transform:scale(.95)}
+@keyframes neon{50%{filter:brightness(1.35)}}
+</style></head><body>
+<div id="splash" aria-hidden="true"><img src="/static/logo.png" alt=""><i></i></div>
+<div class="orbs" aria-hidden="true"><i></i><i></i></div>
+<header><div class="brand"><img class="av" src="/static/logo.png" alt="DEVIL X EMOTE"><div><h1>DEVIL X EMOTE</h1><small><span id="st"></span> Emote Panel</small></div></div><div class="acts"><button id="coin"><img class="ci" src="/static/coin.svg" alt="Coins"><span id="bal">0</span></button><button id="acc"><span id="who">Sign in</span></button></div></header>
+<div id="login" hidden><div class="card"><img class="llogo" src="/static/logo.png" alt=""><h2 id="ltitle">Login</h2>
+<input id="lu" placeholder="Username" autocomplete="username" autocapitalize="none" maxlength="20">
+<input id="lp" type="password" placeholder="Password" autocomplete="current-password">
+<input id="lp2" type="password" placeholder="Confirm password" autocomplete="new-password" hidden>
+<p id="lerr" role="alert"></p>
+<button class="wide" id="go">Login</button><button class="wide link" id="swap">Create account</button><button class="wide link" id="close">Close</button></div></div>
+<main>
+<div class="hero"><div><img src="/static/banner.jpg" alt="DEVIL X EMOTE" width="800" height="800"></div></div>
+<div class="card" id="pw" hidden><h2><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><rect x="4" y="11" width="16" height="10" rx="2"/><path d="M8 11V7a4 4 0 0 1 8 0v4"/></svg>Password</h2><input id="pass" type="password" placeholder="Panel password"></div>
+<div class="card joins" id="joins"><a class="money" data-link="money" target="_blank" rel="noopener noreferrer" href="#"><i><img src="/static/money.svg" alt=""></i><b>FREE MONEY INCOME JOIN GROUP</b><small>JOIN GROUP →</small></a><a data-link="website" target="_blank" rel="noopener noreferrer" href="#"><i><img src="/static/bot.svg" alt=""></i><b>JOIN EMOTE BOT WEBSITE</b><small>NEXT UPDATE →</small></a></div>
+<div id="redeem"><a id="gredeem" data-link="redeem" target="_blank" rel="noopener noreferrer" href="#"><img class="ti" src="/static/ticket.svg" alt="">GET REDEEM</a></div></div>
+<button class="wide" id="myacc">MY ACCOUNT ADD</button>
+<section id="emote">
+<div class="card squad"><h2><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M14.5 17.5 3 6V3h3l11.5 11.5M13 19l6-6M16 16l4 4M19 21l2-2M14.5 6.5 18 3h3v3l-3.5 3.5M5 14l4 4M7 17l-3 3M3 19l2 2"/></svg>Team Code</h2><input id="team" inputmode="numeric" placeholder="Team Code"><h2><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><circle cx="9" cy="8" r="4"/><path d="M2 21c0-7 14-7 14 0M16 4a4 4 0 0 1 0 8M18 15c3 0 4 3 4 6"/></svg>Player UID</h2><div class="two"><input class="uid" inputmode="numeric" placeholder="UID 1"><input class="uid" inputmode="numeric" placeholder="UID 2"><input class="uid" inputmode="numeric" placeholder="UID 3"><input class="uid" inputmode="numeric" placeholder="UID 4"></div></div>
+<div class="cats" id="cats" role="group" aria-label="Emote category"><button type="button" data-c="all" class="on" aria-pressed="true"><span>ALL</span></button><button type="button" data-c="evos" aria-pressed="false"><span>EVOS</span></button><button type="button" data-c="rare" aria-pressed="false"><span>RARE</span></button><button type="button" data-c="epic" aria-pressed="false"><span>EPIC</span></button><button type="button" data-c="mythic" aria-pressed="false"><span>MYTHIC</span></button><button type="button" data-c="artifact" aria-pressed="false"><span>ARTIFACT</span></button><button type="button" data-c="upcoming" aria-pressed="false"><span>UPCOMING</span></button></div>
+<div class="card"><h2><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="4" r="2"/><path d="m4 6 5 4h6l5-4M9 10l1 5-3 7M15 10l-1 5 3 7M10 15h4"/></svg>Emotes</h2><input id="q" placeholder="Search by name or ID"></div><div class="grid" id="grid"></div><p id="none" hidden>No emotes found</p><button class="wide" id="more">See More</button>
+</section>
+<section id="five" hidden><div class="card"><h2><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="7" r="3"/><circle cx="5" cy="10" r="2"/><circle cx="19" cy="10" r="2"/><path d="M7 20c0-8 10-8 10 0M2 18c0-3 2-4 4-4M22 18c0-3-2-4-4-4"/></svg>5 Player Group</h2><input id="fuid" inputmode="numeric" placeholder="Enter your UID"><button class="wide" id="make">Create 5 Player</button></div></section>
+<section id="review" hidden><div class="card"><h2><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="m12 2 3 6.5 7 .8-5.2 4.7 1.5 7-6.3-3.6L5.700 21l1.500-7L2 9.300l7-.8z"/></svg>Reviews</h2><div id="chat"></div>
+<div id="bar"><label for="rimg"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 8h4l2-3h6l2 3h4v12H3z"/><circle cx="12" cy="13" r="3.500"/></svg></label><input id="rimg" type="file" accept="image/*" hidden><input id="rtext" placeholder="Write a review" maxlength="500"><button id="rsend"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M22 2 11 13M22 2l-7 20-4-9-9-4z"/></svg></button></div></div></section>
+<section id="account" hidden>
+<button class="wide link" id="back">Back</button>
+<div class="card squad" style="margin-top:12px"><h2>My Bot Account</h2><p id="binfo">No bot added yet.</p>
+<input id="buid" inputmode="numeric" placeholder="Bot UID" autocomplete="off">
+<input id="bpw" type="password" placeholder="Bot Password" autocomplete="new-password">
+<select id="breg"><option>BD</option><option>IND</option><option>ID</option><option>ME</option><option>PK</option><option>SG</option></select>
+<button class="wide" id="badd">Add Bot</button><button class="wide link" id="bdel" hidden>Remove Bot</button></div>
+</section>
+</main>
+<div id="msg" role="status" hidden></div>
+<nav><button data-t="five"><span><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="7" r="3"/><circle cx="5" cy="10" r="2"/><circle cx="19" cy="10" r="2"/><path d="M7 20c0-8 10-8 10 0M2 18c0-3 2-4 4-4M22 18c0-3-2-4-4-4"/></svg></span>5 Group</button><button data-t="review"><span><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="m12 2 3 6.5 7 .8-5.2 4.7 1.5 7-6.3-3.6L5.700 21l1.500-7L2 9.300l7-.8z"/></svg></span>Review</button><button class="sel" data-t="emote"><span><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="4" r="2"/><path d="m4 6 5 4h6l5-4M9 10l1 5-3 7M15 10l-1 5 3 7M10 15h4"/></svg></span>Emote</button></nav>
+<script src="/static/cats.js"></script><script>
+const $=id=>document.getElementById(id);let all=[],shown=24,busy=false,t;
+const say=m=>{$('msg').textContent=m;$('msg').hidden=false;clearTimeout(t);t=setTimeout(()=>$('msg').hidden=true,4000)};
+let cat='all';
+function draw(){const q=$('q').value.toLowerCase(),list=all.filter(e=>(cat==='all'||(e.cat||catOf(e.id))===cat)&&(e.name+' '+e.id).toLowerCase().includes(q));
+$('none').hidden=list.length>0;
+$('grid').replaceChildren(...list.slice(0,shown).map(e=>{const c=document.createElement('div');c.className='em';
+const add=(tag,txt,cls)=>{const n=document.createElement(tag);n.textContent=txt;if(cls)n.className=cls;c.append(n);return n};
+if(e.image){const i=add('img','');i.loading='lazy';i.alt=e.name;i.onerror=()=>{
+if(i.src.includes('ShahGCreator'))i.src='https://cdn.jsdelivr.net/gh/Shahilali5/FFICONS@main/PNG/'+e.id+'.png';
+else{const p=document.createElement('div');p.className='ph';p.textContent='No image';i.replaceWith(p)}};i.src=e.image}else add('div','','ph').innerHTML='<svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="4" r="2"/><path d="m4 6 5 4h6l5-4M9 10l1 5-3 7M15 10l-1 5 3 7M10 15h4"/></svg>';
+add('b',e.name);add('small',e.id);
+add('button','Send').onclick=()=>act({kind:'emote',team:$('team').value.trim(),uids:[...document.querySelectorAll('.uid')].map(i=>i.value),code:e.id});return c}));
+$('more').hidden=list.length<=shown}
+async function act(body){if(busy)return say('Please wait');busy=true;say('Sending...');
+try{const r=await fetch('/api/act',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({...body,password:$('pass').value})});const d=await r.json();load();if(r.ok)say(d.message);else{say(d.error);if(r.status===409)show('account');if(d.error==='Please login first'){mode(false);$('login').hidden=false}}}catch(e){say('Network error')}busy=false}
+async function load(){try{const d=await(await fetch('/api/state')).json();$('st').title=d.online?'Online':'Offline';$('st').className=d.online?'on':'';$('pw').hidden=!d.locked;auth(d);$('bal').textContent=d.coins??0;botView(d.bot);joinView(d.links);if(JSON.stringify(all)!==JSON.stringify(d.emotes)){all=d.emotes;draw()}}catch(e){}}
+let user='',reg=false;
+$('coin').onclick=()=>{if(!user){mode(false);$('login').hidden=false}};
+const joins=document.querySelectorAll('a[data-link]');
+function joinView(l){joins.forEach(a=>a.href=(l&&l[a.dataset.link])||(a.dataset.link==='redeem'?'/coupon':'#'))}
+joins.forEach(a=>a.onclick=e=>{if(a.getAttribute('href')==='#'){e.preventDefault();say('Link coming soon')}});
+const saved=()=>{try{return localStorage.getItem('account')||''}catch(e){return''}};
+const keep=n=>{try{localStorage.setItem('account',n)}catch(e){}};
+function auth(d){user=d.user||'';$('acc').hidden=!!user;if(user)keep(user)}
+const post=(u,b)=>fetch(u,{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify(b||{})});
+function mode(r){reg=r;$('ltitle').textContent=$('go').textContent=r?'Create account':'Login';$('swap').textContent=r?'Already have an account? Login':'Create account';$('lp2').hidden=!r;$('lu').value=r?'':saved();$('lerr').textContent='';$('lp').value=$('lp2').value=''}
+$('acc').onclick=()=>{mode(false);$('login').hidden=false};
+$('swap').onclick=()=>mode(!reg);$('close').onclick=()=>$('login').hidden=true;
+$('go').onclick=async()=>{const u=$('lu').value.trim(),p=$('lp').value;
+if(reg&&p!==$('lp2').value)return $('lerr').textContent='Passwords do not match';
+$('go').disabled=true;
+try{const r=await post(reg?'/api/register':'/api/login',{username:u,password:p}),d=await r.json();
+if(r.ok){$('login').hidden=true;mode(false);say(d.message);load()}else $('lerr').textContent=d.error}catch(e){$('lerr').textContent='Network error'}
+$('go').disabled=false};
+$('login').onkeydown=e=>{if(e.key==='Enter'&&e.target.tagName==='INPUT')$('go').click()};
+document.querySelectorAll('#cats button').forEach(b=>b.onclick=()=>{cat=b.dataset.c;shown=24;document.querySelectorAll('#cats button').forEach(x=>{x.classList.toggle('on',x===b);x.setAttribute('aria-pressed',x===b)});draw()});
+$('q').oninput=()=>{shown=24;draw()};$('more').onclick=()=>{shown+=24;draw()};
+$('make').onclick=()=>act({kind:'five',uids:[$('fuid').value]});
+let bot=null;
+function show(name){['emote','five','review','account'].forEach(i=>$(i).hidden=i!==name);document.querySelector('.hero').hidden=$('joins').hidden=$('redeem').hidden=$('myacc').hidden=name==='account';
+document.querySelectorAll('nav button').forEach(x=>x.classList.toggle('sel',x.dataset.t===name));scrollTo(0,0);if(name==='review')chat(true)}
+function openAccount(){if(!user){mode(false);$('login').hidden=false;return}show('account')}
+function botView(b){bot=b;const label={online:'Online',connecting:'Connecting...',failed:'Login failed. Check the UID and password.',offline:'Offline'};
+$('binfo').textContent=b?`UID ${b.uid} (${b.region})${b.name&&b.status==='online'?' - '+b.name:''} : ${label[b.status]||b.status}`:'No bot added yet.';
+$('bdel').hidden=!b;$('badd').textContent=b?'Change Bot':'Add Bot'}
+$('myacc').onclick=openAccount;$('back').onclick=()=>show('emote');
+$('badd').onclick=async()=>{$('badd').disabled=true;
+try{const r=await post('/api/bot',{uid:$('buid').value.trim(),password:$('bpw').value,region:$('breg').value}),d=await r.json();
+say(d.message||d.error);if(r.ok){$('buid').value=$('bpw').value='';await load();setTimeout(load,4000)}}catch(e){say('Network error')}$('badd').disabled=false};
+$('bdel').onclick=async()=>{try{const r=await post('/api/bot/remove'),d=await r.json();say(d.message||d.error);await load()}catch(e){say('Network error')}};
+document.querySelectorAll('nav button').forEach(b=>b.onclick=()=>show(b.dataset.t));
+['gesturestart','dblclick'].forEach(n=>document.addEventListener(n,e=>e.preventDefault(),{passive:false}));
+const shrink=async f=>{const i=await createImageBitmap(f),k=Math.min(1,900/Math.max(i.width,i.height)),c=document.createElement('canvas');c.width=i.width*k;c.height=i.height*k;c.getContext('2d').drawImage(i,0,0,c.width,c.height);return new Promise(r=>c.toBlob(r,'image/jpeg',.8))};
+let seen='';
+async function chat(down){try{const d=await(await fetch('/api/reviews')).json(),key=JSON.stringify(d);if(key===seen&&!down)return;seen=key;
+const box=$('chat'),end=down||box.scrollHeight-box.scrollTop-box.clientHeight<60;
+const add=(p,tag,txt)=>{const n=document.createElement(tag);n.textContent=txt;p.append(n);return n};
+box.replaceChildren();d.reviews.forEach(r=>{const m=add(box,'div','');m.className=r.user===d.user?'m me':'m';add(m,'b',r.user);
+if(r.image){const i=add(m,'img','');i.src=r.image;i.alt='';if(end)i.onload=()=>box.scrollTop=box.scrollHeight}
+if(r.text)add(m,'span',r.text);add(m,'small',new Date(r.time*1000).toLocaleString([], {day:'numeric',month:'short',hour:'numeric',minute:'2-digit'}))});
+if(end)box.scrollTop=box.scrollHeight}catch(e){}}
+$('rimg').onchange=()=>document.querySelector('#bar label').classList.toggle('on',!!$('rimg').files[0]);
+$('rsend').onclick=async()=>{if(!user){mode(false);$('login').hidden=false;return}
+const f=new FormData();f.append('text',$('rtext').value);$('rsend').disabled=true;
+try{if($('rimg').files[0])f.append('image',await shrink($('rimg').files[0]).catch(()=>$('rimg').files[0]),'r.jpg');const r=await fetch('/api/review',{method:'POST',body:f});let d={};try{d=await r.json()}catch(e){d={error:r.status===404?'Old server is running. Restart the bot.':'Server error '+r.status}}
+if(r.ok){$('rtext').value=$('rimg').value='';$('rimg').onchange();chat(true)}else say(d.error)}catch(e){say('Could not post: '+e.message)}
+$('rsend').disabled=false};
+setInterval(()=>{if(!$('review').hidden)chat()},5000);
+const orbs=document.querySelector('.orbs');
+setTimeout(()=>$('splash').remove(),1800);
+const seeIt=new IntersectionObserver(a=>a.forEach(x=>{if(x.isIntersecting){x.target.classList.add('reveal');seeIt.unobserve(x.target)}}));
+document.querySelectorAll('main .card').forEach(c=>seeIt.observe(c));
+load();setInterval(load,10000);
+if(location.hash==='#login'){mode(false);$('login').hidden=false}
+</script><script src="/static/fx.js?v=2"></script></body></html>

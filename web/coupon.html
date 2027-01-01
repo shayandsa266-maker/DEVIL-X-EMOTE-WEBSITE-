@@ -1,0 +1,48 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>DEVIL X Coupon Generator</title><link rel="icon" href="/static/logo.png">
+<style>
+@property --a{syntax:"<angle>";initial-value:0deg;inherits:false}
+*{box-sizing:border-box}[hidden]{display:none!important}
+body{margin:0;min-height:100vh;display:grid;place-items:center;padding:20px;overflow-x:hidden;color:#eef6ff;text-align:center;font:600 16px/1.5 Orbitron,system-ui,"Hind Siliguri",sans-serif;background:radial-gradient(circle at 15% 10%,#1d4ed899,transparent 50%),radial-gradient(circle at 90% 90%,#0891b277,transparent 50%),#040816}
+body>i{position:fixed;bottom:-12px;left:var(--x);width:7px;height:7px;border-radius:50%;background:#7dd3fc;box-shadow:0 0 12px 3px #2563eb;animation:up var(--t) linear var(--d) infinite;opacity:0;pointer-events:none}
+main{position:relative;width:100%;max-width:360px;padding:30px 20px;border-radius:30px;border:3px solid transparent;background:linear-gradient(#08102a,#08102a) padding-box,conic-gradient(from var(--a),#2563eb,#22d3ee,#0b1a4a,#60a5fa,#2563eb) border-box;box-shadow:0 0 45px #2563eb99;animation:spin 3s linear infinite,in .6s cubic-bezier(.2,1.4,.4,1)}
+.logo{position:relative;width:118px;height:118px;margin:auto;display:grid;place-items:center}
+.logo::before,.logo::after{content:"";position:absolute;inset:0;border-radius:50%;border:3px solid transparent;border-top-color:#22d3ee;border-bottom-color:#3b82f6;animation:turn 2s linear infinite}
+.logo::after{inset:8px;animation-duration:1.3s;animation-direction:reverse}
+img{width:86px;height:86px;border-radius:50%;box-shadow:0 0 28px #3b82f6;animation:bob 2.4s ease-in-out infinite}
+.busy .logo::before,.busy .logo::after{animation-duration:.5s}
+h1{margin:14px 0 6px;font-size:21px;background:linear-gradient(90deg,#fff,#38bdf8,#fff) 0 0/200%;-webkit-background-clip:text;background-clip:text;color:transparent;animation:flow 2.5s linear infinite}
+p{color:#bfdbfe;font-size:14px;min-height:21px}
+button,a{display:block;position:relative;overflow:hidden;width:100%;margin-top:14px;padding:15px;border:2px solid #7dd3fc;border-radius:40px;font:800 16px Orbitron,system-ui,sans-serif;letter-spacing:1px;color:#fff;cursor:pointer;text-decoration:none;background:linear-gradient(110deg,#1e3a8a,#2563eb,#0ea5e9);box-shadow:0 0 18px #2563eb;animation:beat 1.8s ease-in-out infinite}
+button::after,a::after,.tk::after{content:"";position:absolute;top:0;bottom:0;left:0;width:35%;background:linear-gradient(90deg,transparent,#fff6,transparent);transform:translateX(-150%) skewX(-25deg);animation:swp 2.6s ease-in-out infinite}
+button:active{transform:scale(.95)}button:disabled{opacity:.7}
+.tk{position:relative;overflow:hidden;margin-top:16px;padding:24px 22px;border-radius:18px;font:900 22px monospace;letter-spacing:2px;overflow-wrap:anywhere;background:radial-gradient(circle at 0 50%,#08102a 13px,#0000 14px),radial-gradient(circle at 100% 50%,#08102a 13px,#0000 14px),linear-gradient(135deg,#1d4ed8,#0ea5e9);text-shadow:0 2px 8px #001b5e;animation:flip .8s cubic-bezier(.2,1.4,.4,1)}
+.tk::before{content:"";position:absolute;inset:8px 20px;border:2px dashed #fff9;border-radius:10px}
+.pop{position:fixed;left:50%;top:50%;width:9px;height:14px;pointer-events:none;background:var(--c);animation:pop 1.1s ease-out forwards}
+@keyframes spin{to{--a:360deg}}@keyframes turn{to{rotate:360deg}}@keyframes bob{50%{transform:translateY(-6px) scale(1.05)}}
+@keyframes in{from{opacity:0;transform:translateY(50px) scale(.85)}}@keyframes flow{to{background-position:-200% 0}}
+@keyframes beat{50%{box-shadow:0 0 30px 4px #22d3ee}}@keyframes swp{60%,100%{transform:translateX(420%) skewX(-25deg)}}
+@keyframes flip{from{opacity:0;transform:perspective(600px) rotateX(90deg)}}
+@keyframes up{15%{opacity:.9}to{opacity:0;transform:translate(30px,-105vh)}}
+@keyframes pop{to{opacity:0;transform:translate(var(--x),var(--y)) rotate(540deg)}}
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important}body>i,.pop{display:none}}
+</style></head><body><main>
+<div class="logo"><img src="/static/logo.png" alt="DEVIL X"></div>
+<h1>Coupon Generator</h1>
+<p id="msg" role="status">Verify your account to get a free coupon.</p>
+<button id="verify">Verify</button>
+<a id="login" href="/#login" hidden>Login first</a>
+<div id="box" hidden></div>
+</main>
+<script>
+const $=id=>document.getElementById(id),say=m=>$('msg').textContent=m,wait=ms=>new Promise(r=>setTimeout(r,ms));
+const api=async(u,b)=>{const r=await fetch(u,b===undefined?{}:{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify(b)});return{ok:r.ok,status:r.status,d:await r.json()}};
+const bit=(tag,cls,vars)=>{const e=document.createElement(tag);e.className=cls;for(const k in vars)e.style.setProperty(k,vars[k]);document.body.append(e);return e},R=Math.random;
+for(let i=0;i<24;i++)bit('i','',{'--x':R()*100+'vw','--t':4+R()*6+'s','--d':-R()*8+'s'});
+const party=()=>{for(let i=0;i<40;i++){const e=bit('b','pop',{'--x':R()*340-170+'px','--y':R()*500-300+'px','--c':['#38bdf8','#2563eb','#fff','#22d3ee'][i%4]});setTimeout(()=>e.remove(),1200)}};
+$('verify').onclick=async()=>{$('verify').disabled=true;say('Verifying...');document.querySelector('main').classList.add('busy');
+try{await wait(1200);const{ok,status,d}=await api('/api/free',{});
+if(ok){say(d.message||'Coins added successfully');$('verify').hidden=true;$('box').hidden=false;party();await wait(900);location.replace('/')}
+else{say(d.error);$('login').hidden=status!==401;if(status===429)$('verify').disabled=true}}catch(e){say('Network error')}
+document.querySelector('main').classList.remove('busy');$('verify').disabled=false};
+$('verify').click();   // পেজ খুললেই নিজে থেকে কয়েন যোগ হয়
+</script></body></html>
